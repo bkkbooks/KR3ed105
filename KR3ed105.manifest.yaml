@@ -1,0 +1,5489 @@
+canonical_identifier: bkk:krp/KR3ed105/v1
+canonical_location: https://kanripo.org/bkk/KR3ed105/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 串雅內外編
+  identifiers:
+    krp: KR3ed105
+  tags:
+    kr-categories: KR3ed
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ed105.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ed105_000.yaml, hash: 'sha256:20afbbc2aa8beab90be32760b9b9b1aa088e5fb7d367a2a50cfa513030639823'}
+  - {seq: 1, filename: KR3ed105_001.yaml, hash: 'sha256:f36dc6950c54fe479d5a96833b36a69f7a2f38ebefb884a57795d433e6c40a45'}
+  - {seq: 2, filename: KR3ed105_002.yaml, hash: 'sha256:4766d5ac34e9b5ae14c8e55fde52af9b767fff5483a7c01fdbddbcf15c8a856f'}
+  - {seq: 3, filename: KR3ed105_003.yaml, hash: 'sha256:3043d4b9ef97c9d39af7f1981d43323a3b6e31061cc4691a3352ac7cc785e1ff'}
+  - {seq: 4, filename: KR3ed105_004.yaml, hash: 'sha256:9d89c83af561b2dc78bb6763b28ebb509752211aa96e4f005608bca40201eff9'}
+  - {seq: 0, filename: KR3ed105_000.yaml, hash: 'sha256:6c36bb1d8777a607bcf546671bf118a00a696e31980b72c4e2d3f2ceb52cf23f'}
+  - {seq: 1, filename: KR3ed105_001.yaml, hash: 'sha256:f36dc6950c54fe479d5a96833b36a69f7a2f38ebefb884a57795d433e6c40a45'}
+  - {seq: 2, filename: KR3ed105_002.yaml, hash: 'sha256:4766d5ac34e9b5ae14c8e55fde52af9b767fff5483a7c01fdbddbcf15c8a856f'}
+  - {seq: 3, filename: KR3ed105_003.yaml, hash: 'sha256:3043d4b9ef97c9d39af7f1981d43323a3b6e31061cc4691a3352ac7cc785e1ff'}
+  - {seq: 4, filename: KR3ed105_004.yaml, hash: 'sha256:9d89c83af561b2dc78bb6763b28ebb509752211aa96e4f005608bca40201eff9'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3ed105_001.markers.yaml, hash: 'sha256:493f7ee5c9b7cbec27c623e7ce6b2f1205bf9f5949da0bbd8aafd10c8216c112'}
+  - {seq: 2, role: markers, filename: assets/KR3ed105_002.markers.yaml, hash: 'sha256:613bf32c79913faf3b6fbf887660dee22124f502a0d3513ac7a35a54f67c9a86'}
+  - {seq: 3, role: markers, filename: assets/KR3ed105_003.markers.yaml, hash: 'sha256:b9cadbab656016bc8cb810589e7039c54ec969cfa20410ab386aa400acd04d31'}
+  - {seq: 4, role: markers, filename: assets/KR3ed105_004.markers.yaml, hash: 'sha256:a40d6f04a1477510300e15062b4586e53c1cd8922d2b4b802b37f837c19e461f'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ed105_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 3233
+  label: 串雅內編
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ed105_jc_000-d2d2
+    span:
+    - body
+    - 4
+    - 1391
+  label: 緒論
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ed105_jc_000-d2d3
+    span:
+    - body
+    - 1391
+    - 2203
+  label: 凡例
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ed105_jc_000-d2d4
+    span:
+    - body
+    - 2203
+    - 2827
+  label: 原序
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ed105_jc_000-d2d5
+    span:
+    - body
+    - 2827
+    - 3233
+  label: 重校刊串雅內編小引
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 7942
+  label: 串雅內編
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6d2
+    span:
+    - body
+    - 2
+    - 2065
+  label: 截藥總治門
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d2d2
+    span:
+    - body
+    - 7
+    - 76
+  label: 黃鶴丹
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d2d3
+    span:
+    - body
+    - 76
+    - 192
+  label: 青囊丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d2d4
+    span:
+    - body
+    - 192
+    - 437
+  label: 鯉鯪丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d2d5
+    span:
+    - body
+    - 437
+    - 666
+  label: 蜜犀丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d2d6
+    span:
+    - body
+    - 666
+    - 759
+  label: 普濟丹
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d2d7
+    span:
+    - body
+    - 759
+    - 987
+  label: 蓬萊丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d2d8
+    span:
+    - body
+    - 987
+    - 1142
+  label: 發汗散
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d2d9
+    span:
+    - body
+    - 1142
+    - 1273
+  label: 仙桃丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d2d10
+    span:
+    - body
+    - 1273
+    - 1475
+  label: 餘糧丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d2d11
+    span:
+    - body
+    - 1475
+    - 1598
+  label: 八仙丹
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d2d12
+    span:
+    - body
+    - 1598
+    - 1820
+  label: 花蕊石散
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d2d13
+    span:
+    - body
+    - 1820
+    - 2065
+  label: 太乙膏
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6d3
+    span:
+    - body
+    - 2065
+    - 7942
+  label: 截藥內治門
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d2
+    span:
+    - body
+    - 2070
+    - 2161
+  label: 治傷寒結胸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d3
+    span:
+    - body
+    - 2161
+    - 2264
+  label: 拿瘧
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d4
+    span:
+    - body
+    - 2264
+    - 2330
+  label: 宣木散
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d5
+    span:
+    - body
+    - 2330
+    - 2386
+  label: 闢瘟丹
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d6
+    span:
+    - body
+    - 2386
+    - 2443
+  label: 截頭風
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d7
+    span:
+    - body
+    - 2443
+    - 2484
+  label: 治頭痛
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d8
+    span:
+    - body
+    - 2484
+    - 2532
+  label: 都梁丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d9
+    span:
+    - body
+    - 2532
+    - 2621
+  label: 鶴頂丹
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d10
+    span:
+    - body
+    - 2621
+    - 2784
+  label: 時行痰嗽
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d11
+    span:
+    - body
+    - 2784
+    - 2915
+  label: 保靈丹
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d12
+    span:
+    - body
+    - 2915
+    - 3105
+  label: 交感丹
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d13
+    span:
+    - body
+    - 3105
+    - 3229
+  label: 獨步散
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d14
+    span:
+    - body
+    - 3229
+    - 3467
+  label: 膈氣暫開關方
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d15
+    span:
+    - body
+    - 3467
+    - 3582
+  label: 起廢丹
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d16
+    span:
+    - body
+    - 3582
+    - 3789
+  label: 坎離丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d17
+    span:
+    - body
+    - 3789
+    - 3848
+  label: 元德膏
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d18
+    span:
+    - body
+    - 3848
+    - 3908
+  label: 解惡丹
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d19
+    span:
+    - body
+    - 3908
+    - 3984
+  label: 治老人不寐
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d20
+    span:
+    - body
+    - 3984
+    - 4040
+  label: 安寐丹
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d21
+    span:
+    - body
+    - 4040
+    - 4130
+  label: 瀉火湯
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d22
+    span:
+    - body
+    - 4130
+    - 4367
+  label: 靈寶化積膏
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d23
+    span:
+    - body
+    - 4367
+    - 4453
+  label: 截癲
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d24
+    span:
+    - body
+    - 4453
+    - 4599
+  label: 回癲湯
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d25
+    span:
+    - body
+    - 4599
+    - 4776
+  label: 收呆湯
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d26
+    span:
+    - body
+    - 4776
+    - 4857
+  label: 啟迷丹
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d27
+    span:
+    - body
+    - 4857
+    - 4950
+  label: 摩腰丹
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d28
+    span:
+    - body
+    - 4950
+    - 4980
+  label: 貼腰膏
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d29
+    span:
+    - body
+    - 4980
+    - 5099
+  label: 威喜丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d30
+    span:
+    - body
+    - 5099
+    - 5180
+  label: 蠱臌
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d31
+    span:
+    - body
+    - 5180
+    - 5383
+  label: 血臌
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d32
+    span:
+    - body
+    - 5383
+    - 5402
+  label: 分水丹
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d33
+    span:
+    - body
+    - 5402
+    - 5498
+  label: 疝氣方
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d34
+    span:
+    - body
+    - 5498
+    - 5565
+  label: 韋氏方
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d35
+    span:
+    - body
+    - 5565
+    - 5623
+  label: 去鈴丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d36
+    span:
+    - body
+    - 5623
+    - 5690
+  label: 返魂丹
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d37
+    span:
+    - body
+    - 5690
+    - 5750
+  label: 鐵刷丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d38
+    span:
+    - body
+    - 5750
+    - 5826
+  label: 截瀉丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d39
+    span:
+    - body
+    - 5826
+    - 6036
+  label: 寧和堂暖臍膏
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d40
+    span:
+    - body
+    - 6036
+    - 6095
+  label: 截水腫
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d41
+    span:
+    - body
+    - 6095
+    - 6156
+  label: 截黃
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d42
+    span:
+    - body
+    - 6156
+    - 6213
+  label: 截痢
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d43
+    span:
+    - body
+    - 6213
+    - 6335
+  label: 加味綠礬丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d44
+    span:
+    - body
+    - 6335
+    - 6409
+  label: 貼目取翳
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d45
+    span:
+    - body
+    - 6409
+    - 6436
+  label: 治淚眼
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d46
+    span:
+    - body
+    - 6436
+    - 6510
+  label: 二百味花草膏
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d47
+    span:
+    - body
+    - 6510
+    - 6590
+  label: 開聾
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d48
+    span:
+    - body
+    - 6590
+    - 6838
+  label: 喉風閉塞
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d49
+    span:
+    - body
+    - 6838
+    - 6891
+  label: 吹喉藥
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d50
+    span:
+    - body
+    - 6891
+    - 7000
+  label: 黑龍膏
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d51
+    span:
+    - body
+    - 7000
+    - 7154
+  label: 冰梅丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d52
+    span:
+    - body
+    - 7154
+    - 7205
+  label: 中分散
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d53
+    span:
+    - body
+    - 7205
+    - 7323
+  label: 急風散
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d54
+    span:
+    - body
+    - 7323
+    - 7438
+  label: 小紅丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d55
+    span:
+    - body
+    - 7438
+    - 7509
+  label: 釘胎丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d56
+    span:
+    - body
+    - 7509
+    - 7630
+  label: 硝石丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d57
+    span:
+    - body
+    - 7630
+    - 7727
+  label: 珍珠滾痰丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d2.d6.d3d58
+    span:
+    - body
+    - 7727
+    - 7942
+  label: 三陰久瘧立止方
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 7793
+  label: 串雅內編
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7d2
+    span:
+    - body
+    - 2
+    - 7793
+  label: 截藥外治門
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d2
+    span:
+    - body
+    - 7
+    - 63
+  label: 散毒仙丹
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d3
+    span:
+    - body
+    - 63
+    - 216
+  label: 消毒散
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d4
+    span:
+    - body
+    - 216
+    - 286
+  label: 陰陽黃
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d5
+    span:
+    - body
+    - 286
+    - 358
+  label: 五毒丹
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d6
+    span:
+    - body
+    - 358
+    - 617
+  label: 發背膏藥
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d7
+    span:
+    - body
+    - 617
+    - 721
+  label: 白靈藥
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d8
+    span:
+    - body
+    - 721
+    - 1036
+  label: 紅升丹
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d9
+    span:
+    - body
+    - 1036
+    - 1593
+  label: 白降丹一名夏冰對配丹
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d10
+    span:
+    - body
+    - 1593
+    - 1632
+  label: 四金剛
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d11
+    span:
+    - body
+    - 1632
+    - 1721
+  label: 五虎下西川
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d12
+    span:
+    - body
+    - 1721
+    - 1799
+  label: 坎宮錠
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d13
+    span:
+    - body
+    - 1799
+    - 1840
+  label: 鐵井闌
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d14
+    span:
+    - body
+    - 1840
+    - 1991
+  label: 代刀膏
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d15
+    span:
+    - body
+    - 1991
+    - 2071
+  label: 生肌散
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d16
+    span:
+    - body
+    - 2071
+    - 2143
+  label: 開刀麻藥
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d17
+    span:
+    - body
+    - 2143
+    - 2268
+  label: 換皮麻藥
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d18
+    span:
+    - body
+    - 2268
+    - 2378
+  label: 生肌散
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d19
+    span:
+    - body
+    - 2378
+    - 2511
+  label: 癰疽
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d20
+    span:
+    - body
+    - 2511
+    - 2527
+  label: 決膿妙法
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d21
+    span:
+    - body
+    - 2527
+    - 2572
+  label: 立消散
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d22
+    span:
+    - body
+    - 2572
+    - 2767
+  label: 千里光膏
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d23
+    span:
+    - body
+    - 2767
+    - 2910
+  label: 護心散
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d24
+    span:
+    - body
+    - 2910
+    - 3055
+  label: 透骨丹
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d25
+    span:
+    - body
+    - 3055
+    - 3241
+  label: 醉仙散
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d26
+    span:
+    - body
+    - 3241
+    - 3388
+  label: 再造散
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d27
+    span:
+    - body
+    - 3388
+    - 3806
+  label: 大麻風
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d28
+    span:
+    - body
+    - 3806
+    - 3844
+  label: 聚疔毒
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d29
+    span:
+    - body
+    - 3844
+    - 4023
+  label: 瘰癧奇方
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d30
+    span:
+    - body
+    - 4023
+    - 4100
+  label: 生肌膏
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d31
+    span:
+    - body
+    - 4100
+    - 4138
+  label: 提氣湯
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d32
+    span:
+    - body
+    - 4138
+    - 4181
+  label: 三妙散
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d33
+    span:
+    - body
+    - 4181
+    - 4324
+  label: 消瘰癧痰毒
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d34
+    span:
+    - body
+    - 4324
+    - 4433
+  label: 提癧丹
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d35
+    span:
+    - body
+    - 4433
+    - 4508
+  label: 神授五公散
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d36
+    span:
+    - body
+    - 4508
+    - 4832
+  label: 三品錠子
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d37
+    span:
+    - body
+    - 4832
+    - 4864
+  label: 治火丹
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d38
+    span:
+    - body
+    - 4864
+    - 4964
+  label: 治瘡二法
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d39
+    span:
+    - body
+    - 4964
+    - 5054
+  label: 搽瘡成水
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d40
+    span:
+    - body
+    - 5054
+    - 5154
+  label: 掃疥
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d41
+    span:
+    - body
+    - 5154
+    - 5291
+  label: 七制松香膏
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d42
+    span:
+    - body
+    - 5291
+    - 5336
+  label: 諸瘡摻藥
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d43
+    span:
+    - body
+    - 5336
+    - 5392
+  label: 破棺丹
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d44
+    span:
+    - body
+    - 5392
+    - 5673
+  label: 一搽光
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d45
+    span:
+    - body
+    - 5673
+    - 5728
+  label: 小金絲膏
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d46
+    span:
+    - body
+    - 5728
+    - 5791
+  label: 截癬
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d47
+    span:
+    - body
+    - 5791
+    - 5901
+  label: 九熏丹
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d48
+    span:
+    - body
+    - 5901
+    - 6197
+  label: 枯瘤散
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d49
+    span:
+    - body
+    - 6197
+    - 6272
+  label: 斂瘤膏
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d50
+    span:
+    - body
+    - 6272
+    - 6330
+  label: 治流火方
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d51
+    span:
+    - body
+    - 6330
+    - 6528
+  label: 取痣餅藥
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d52
+    span:
+    - body
+    - 6528
+    - 6584
+  label: 點痣藥
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d53
+    span:
+    - body
+    - 6584
+    - 6600
+  label: 點黑痣
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d54
+    span:
+    - body
+    - 6600
+    - 6759
+  label: 治臁瘡
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d55
+    span:
+    - body
+    - 6759
+    - 6827
+  label: 勝金丹
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d56
+    span:
+    - body
+    - 6827
+    - 6870
+  label: 整骨麻藥
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d57
+    span:
+    - body
+    - 6870
+    - 7335
+  label: 天下第一金瘡藥
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d58
+    span:
+    - body
+    - 7335
+    - 7446
+  label: 接骨至神丹
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d59
+    span:
+    - body
+    - 7446
+    - 7473
+  label: 陰囊爛盡
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d60
+    span:
+    - body
+    - 7473
+    - 7534
+  label: 美首膏
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d61
+    span:
+    - body
+    - 7534
+    - 7571
+  label: 手足皴裂
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d62
+    span:
+    - body
+    - 7571
+    - 7610
+  label: 治陰蝕
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d63
+    span:
+    - body
+    - 7610
+    - 7765
+  label: 治體氣方
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d2.d7.d2d64
+    span:
+    - body
+    - 7765
+    - 7793
+  label: 免喉中生蛾
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 3731
+  label: 串雅內編
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8d2
+    span:
+    - body
+    - 2
+    - 442
+  label: 截藥雜治門
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d2d2
+    span:
+    - body
+    - 7
+    - 140
+  label: 取牙鯽魚霜
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d2d3
+    span:
+    - body
+    - 140
+    - 284
+  label: 黑髮仙丹
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d2d4
+    span:
+    - body
+    - 284
+    - 320
+  label: 腳鹼
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d2d5
+    span:
+    - body
+    - 320
+    - 342
+  label: 足趾雞眼
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d2d6
+    span:
+    - body
+    - 342
+    - 442
+  label: 吹耳方
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8d3
+    span:
+    - body
+    - 442
+    - 1757
+  label: 頂藥
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d3d4
+    span:
+    - body
+    - 449
+    - 551
+  label: 巴霜頂
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d3d5
+    span:
+    - body
+    - 551
+    - 601
+  label: 牛郎頂
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d3d6
+    span:
+    - body
+    - 601
+    - 790
+  label: 青綠頂
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d3d7
+    span:
+    - body
+    - 790
+    - 869
+  label: 硫黃頂
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d3d8
+    span:
+    - body
+    - 869
+    - 1121
+  label: 黑鹽頂
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d3d9
+    span:
+    - body
+    - 1121
+    - 1155
+  label: 三奇頂
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d3d10
+    span:
+    - body
+    - 1155
+    - 1302
+  label: 金線頂
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d3d11
+    span:
+    - body
+    - 1302
+    - 1517
+  label: 砒霜頂
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d3d12
+    span:
+    - body
+    - 1517
+    - 1598
+  label: 皂礬頂
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d3d13
+    span:
+    - body
+    - 1598
+    - 1719
+  label: 碧霞丹
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d3d14
+    span:
+    - body
+    - 1719
+    - 1757
+  label: 陰陽湯
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8d4
+    span:
+    - body
+    - 1757
+    - 3731
+  label: 串藥
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d4d4
+    span:
+    - body
+    - 1764
+    - 1935
+  label: 牛郎串
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d4d5
+    span:
+    - body
+    - 1935
+    - 2129
+  label: 榔霜串
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d4d6
+    span:
+    - body
+    - 2129
+    - 2180
+  label: 黃甲串
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d4d7
+    span:
+    - body
+    - 2180
+    - 2350
+  label: 無極丸
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d4d8
+    span:
+    - body
+    - 2350
+    - 2438
+  label: 備急丸
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d4d9
+    span:
+    - body
+    - 2438
+    - 2639
+  label: 烏龍串
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d4d10
+    span:
+    - body
+    - 2639
+    - 2711
+  label: 犀黃串
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d4d11
+    span:
+    - body
+    - 2711
+    - 2849
+  label: 天一水串
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d4d12
+    span:
+    - body
+    - 2849
+    - 2932
+  label: 牽牛串
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d4d13
+    span:
+    - body
+    - 2932
+    - 2982
+  label: 禹功散
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d4d14
+    span:
+    - body
+    - 2982
+    - 3038
+  label: 雙牛串
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d4d15
+    span:
+    - body
+    - 3038
+    - 3150
+  label: 五香串
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d4d16
+    span:
+    - body
+    - 3150
+    - 3322
+  label: 車螯串
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d4d17
+    span:
+    - body
+    - 3322
+    - 3580
+  label: 八寶串
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d4d18
+    span:
+    - body
+    - 3580
+    - 3608
+  label: 腹脅痞塊
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d4d19
+    span:
+    - body
+    - 3608
+    - 3630
+  label: 發背初起
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d4d20
+    span:
+    - body
+    - 3630
+    - 3667
+  label: 逐黃散
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d2.d8.d4d21
+    span:
+    - body
+    - 3667
+    - 3731
+  label: 絞腸痧
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 7101
+  label: 串雅內編
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9d2
+    span:
+    - body
+    - 2
+    - 2637
+  label: 單方內治門
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d2
+    span:
+    - body
+    - 7
+    - 108
+  label: 暖益腰膝
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d3
+    span:
+    - body
+    - 108
+    - 320
+  label: 金粟丸
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d4
+    span:
+    - body
+    - 320
+    - 530
+  label: 仙傳膏
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d5
+    span:
+    - body
+    - 530
+    - 687
+  label: 青藤膏
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d6
+    span:
+    - body
+    - 687
+    - 750
+  label: 白虎癧癤風
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d7
+    span:
+    - body
+    - 750
+    - 816
+  label: 乾血癆
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d8
+    span:
+    - body
+    - 816
+    - 868
+  label: 治大風
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d9
+    span:
+    - body
+    - 868
+    - 920
+  label: 猝心痛
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d10
+    span:
+    - body
+    - 920
+    - 1064
+  label: 心痛
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d11
+    span:
+    - body
+    - 1064
+    - 1084
+  label: 腰腳疼痛
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d12
+    span:
+    - body
+    - 1084
+    - 1257
+  label: 水腫
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d13
+    span:
+    - body
+    - 1257
+    - 1294
+  label: 風眼赤爛
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d14
+    span:
+    - body
+    - 1294
+    - 1335
+  label: 洗眼中星
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d15
+    span:
+    - body
+    - 1335
+    - 1344
+  label: 紅眼
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d16
+    span:
+    - body
+    - 1344
+    - 1381
+  label: 睡起目赤
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d17
+    span:
+    - body
+    - 1381
+    - 1421
+  label: 喉風
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d18
+    span:
+    - body
+    - 1421
+    - 1436
+  label: 驚氣失音
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d19
+    span:
+    - body
+    - 1436
+    - 1476
+  label: 咽中結塊
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d20
+    span:
+    - body
+    - 1476
+    - 1519
+  label: 鼻血不止
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d21
+    span:
+    - body
+    - 1519
+    - 1546
+  label: 鼻中肉墜
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d22
+    span:
+    - body
+    - 1546
+    - 1646
+  label: 噴嚏丸
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d23
+    span:
+    - body
+    - 1646
+    - 1783
+  label: 灌鼻出涎
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d24
+    span:
+    - body
+    - 1783
+    - 1800
+  label: 耳鳴
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d25
+    span:
+    - body
+    - 1800
+    - 1810
+  label: 耳內腫痛
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d26
+    span:
+    - body
+    - 1810
+    - 1840
+  label: 風熱牙痛紫金散
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d27
+    span:
+    - body
+    - 1840
+    - 1859
+  label: 痞塊
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d28
+    span:
+    - body
+    - 1859
+    - 1942
+  label: 盜汗
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d29
+    span:
+    - body
+    - 1942
+    - 1957
+  label: 白濁
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d30
+    span:
+    - body
+    - 1957
+    - 1972
+  label: 止呃逆
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d31
+    span:
+    - body
+    - 1972
+    - 2061
+  label: 變通丸
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d32
+    span:
+    - body
+    - 2061
+    - 2195
+  label: 治痢初起
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d33
+    span:
+    - body
+    - 2195
+    - 2210
+  label: 夢泄
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d34
+    span:
+    - body
+    - 2210
+    - 2296
+  label: 紅白淋帶
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d35
+    span:
+    - body
+    - 2296
+    - 2328
+  label: 乳汁不通
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d36
+    span:
+    - body
+    - 2328
+    - 2344
+  label: 生乳
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d37
+    span:
+    - body
+    - 2344
+    - 2454
+  label: 急慢驚風
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d38
+    span:
+    - body
+    - 2454
+    - 2512
+  label: 小兒舌筍
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d39
+    span:
+    - body
+    - 2512
+    - 2556
+  label: 驗胎方
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d2d40
+    span:
+    - body
+    - 2556
+    - 2637
+  label: 外應膏
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9d3
+    span:
+    - body
+    - 2637
+    - 5099
+  label: 單方外治門
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d2
+    span:
+    - body
+    - 2642
+    - 2735
+  label: 國老膏
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d3
+    span:
+    - body
+    - 2735
+    - 2842
+  label: 烏龍膏
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d4
+    span:
+    - body
+    - 2842
+    - 2915
+  label: 消癰酒
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d5
+    span:
+    - body
+    - 2915
+    - 2925
+  label: 止腫毒
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d6
+    span:
+    - body
+    - 2925
+    - 2938
+  label: 快馬癰
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d7
+    span:
+    - body
+    - 2938
+    - 2953
+  label: 多骨癰
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d8
+    span:
+    - body
+    - 2953
+    - 2977
+  label: 疔瘡
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d9
+    span:
+    - body
+    - 2977
+    - 3004
+  label: 起杖瘡疔皮
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d10
+    span:
+    - body
+    - 3004
+    - 3048
+  label: 橫痃便毒
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d11
+    span:
+    - body
+    - 3048
+    - 3091
+  label: 一切癰疽
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d12
+    span:
+    - body
+    - 3091
+    - 3136
+  label: 脫疽
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d13
+    span:
+    - body
+    - 3136
+    - 3180
+  label: 指生天蛇
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d14
+    span:
+    - body
+    - 3180
+    - 3201
+  label: 諸瘡弩肉
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d15
+    span:
+    - body
+    - 3201
+    - 3230
+  label: 癰腫無頭
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d16
+    span:
+    - body
+    - 3230
+    - 3249
+  label: 腋下癭瘤
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d17
+    span:
+    - body
+    - 3249
+    - 3272
+  label: 頭瘡生蛆
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d18
+    span:
+    - body
+    - 3272
+    - 3394
+  label: 乳癰
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d19
+    span:
+    - body
+    - 3394
+    - 3420
+  label: 乳頭裂破
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d20
+    span:
+    - body
+    - 3420
+    - 3494
+  label: 瘭疽毒瘡
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d21
+    span:
+    - body
+    - 3494
+    - 3639
+  label: 甲疽延爛
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d22
+    span:
+    - body
+    - 3639
+    - 3659
+  label: 鵝掌風
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d23
+    span:
+    - body
+    - 3659
+    - 3693
+  label: 散毒
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d24
+    span:
+    - body
+    - 3693
+    - 3781
+  label: 洗癩頭方
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d25
+    span:
+    - body
+    - 3781
+    - 3815
+  label: 痰核
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d26
+    span:
+    - body
+    - 3815
+    - 3839
+  label: 咽舌生瘡
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d27
+    span:
+    - body
+    - 3839
+    - 3879
+  label: 金瘡
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d28
+    span:
+    - body
+    - 3879
+    - 3938
+  label: 攧撲欲死
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d29
+    span:
+    - body
+    - 3938
+    - 3969
+  label: 金刃不出
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d30
+    span:
+    - body
+    - 3969
+    - 3997
+  label: 被砍斷筋
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d31
+    span:
+    - body
+    - 3997
+    - 4217
+  label: 乳岩
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d32
+    span:
+    - body
+    - 4217
+    - 4431
+  label: 火燒瘡
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d33
+    span:
+    - body
+    - 4431
+    - 4550
+  label: 湯火傷
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d34
+    span:
+    - body
+    - 4550
+    - 4582
+  label: 癬
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d35
+    span:
+    - body
+    - 4582
+    - 4864
+  label: 水腫腳氣
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d36
+    span:
+    - body
+    - 4864
+    - 4878
+  label: 口吻生瘡
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d37
+    span:
+    - body
+    - 4878
+    - 5026
+  label: 肛門痔痛
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d38
+    span:
+    - body
+    - 5026
+    - 5067
+  label: 疔瘡走黃
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d39
+    span:
+    - body
+    - 5067
+    - 5076
+  label: 發背陰毒
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d3d40
+    span:
+    - body
+    - 5076
+    - 5099
+  label: 項下氣癭
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9d4
+    span:
+    - body
+    - 5099
+    - 5969
+  label: 單方雜治門
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d4d2
+    span:
+    - body
+    - 5104
+    - 5191
+  label: 拔白換黑
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d4d3
+    span:
+    - body
+    - 5191
+    - 5262
+  label: 食生米
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d4d4
+    span:
+    - body
+    - 5262
+    - 5279
+  label: 齒黃
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d4d5
+    span:
+    - body
+    - 5279
+    - 5297
+  label: 禿鬢髮稀
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d4d6
+    span:
+    - body
+    - 5297
+    - 5335
+  label: 小兒鱗體
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d4d7
+    span:
+    - body
+    - 5335
+    - 5633
+  label: 猘犬咬傷
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d4d8
+    span:
+    - body
+    - 5633
+    - 5698
+  label: 蛇虺咬傷
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d4d9
+    span:
+    - body
+    - 5698
+    - 5728
+  label: 蜈蚣咬傷
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d4d10
+    span:
+    - body
+    - 5728
+    - 5795
+  label: 毒蛇咬傷
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d4d11
+    span:
+    - body
+    - 5795
+    - 5902
+  label: 精清不孕
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d4d12
+    span:
+    - body
+    - 5902
+    - 5930
+  label: 截溺
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d4d13
+    span:
+    - body
+    - 5930
+    - 5969
+  label: 面上黑氣
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9d5
+    span:
+    - body
+    - 5969
+    - 7101
+  label: 單方奇病門
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d5d2
+    span:
+    - body
+    - 5974
+    - 6086
+  label: 山鞠散
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d5d3
+    span:
+    - body
+    - 6086
+    - 6293
+  label: 產後肉線
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d5d4
+    span:
+    - body
+    - 6293
+    - 6346
+  label: 截腸怪病
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d5d5
+    span:
+    - body
+    - 6346
+    - 6473
+  label: 伐毛丹
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d5d6
+    span:
+    - body
+    - 6473
+    - 6517
+  label: 血壅怪病
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d5d7
+    span:
+    - body
+    - 6517
+    - 6544
+  label: 眉毛搖動
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d5d8
+    span:
+    - body
+    - 6544
+    - 6586
+  label: 筋肉化蟲
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d5d9
+    span:
+    - body
+    - 6586
+    - 6610
+  label: 病笑不休
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d5d10
+    span:
+    - body
+    - 6610
+    - 6676
+  label: 離魂
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d5d11
+    span:
+    - body
+    - 6676
+    - 6722
+  label: 氣奔
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d5d12
+    span:
+    - body
+    - 6722
+    - 6792
+  label: 救割全生湯
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d5d13
+    span:
+    - body
+    - 6792
+    - 6843
+  label: 男子乳腫
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d5d14
+    span:
+    - body
+    - 6843
+    - 6885
+  label: 糞門生蟲
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d5d15
+    span:
+    - body
+    - 6885
+    - 6950
+  label: 眼內肉線
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d5d16
+    span:
+    - body
+    - 6950
+    - 7015
+  label: 熱毒濕瘡
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d2.d9.d5d17
+    span:
+    - body
+    - 7015
+    - 7101
+  label: 祛火丹
+  type: section
+  level: 4
+- ref:
+    seq: 0
+    marker_id: KR3ed105_jc_000-d3.h1s1
+    span:
+    - body
+    - 0
+    - 4
+  label: 串雅外編
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_000-d3.h1s1
+    span:
+    - body
+    - 0
+    - 2788
+  label: 串雅外編
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2d2
+    span:
+    - body
+    - 2
+    - 676
+  label: 禁藥門
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d2d2
+    span:
+    - body
+    - 5
+    - 63
+  label: 李子建殺鬼丸
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d2d3
+    span:
+    - body
+    - 63
+    - 105
+  label: 闢疫
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d2d4
+    span:
+    - body
+    - 105
+    - 125
+  label: 時疫大行
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d2d5
+    span:
+    - body
+    - 125
+    - 196
+  label: 截瘧
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d2d6
+    span:
+    - body
+    - 196
+    - 253
+  label: 香草散
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d2d7
+    span:
+    - body
+    - 253
+    - 350
+  label: 闢水毒
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d2d8
+    span:
+    - body
+    - 350
+    - 367
+  label: 除蟲蟻
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d2d9
+    span:
+    - body
+    - 367
+    - 408
+  label: 禁蚊
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d2d10
+    span:
+    - body
+    - 408
+    - 451
+  label: 滅蝨除蚤
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d2d11
+    span:
+    - body
+    - 451
+    - 481
+  label: 闢蠅蚊
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d2d12
+    span:
+    - body
+    - 481
+    - 533
+  label: 除蚤蝨蛇蟲諸毒
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d2d13
+    span:
+    - body
+    - 533
+    - 553
+  label: 除臭蟲
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d2d14
+    span:
+    - body
+    - 553
+    - 598
+  label: 闢痘入目
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d2d15
+    span:
+    - body
+    - 598
+    - 617
+  label: 驅螞蟥
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d2d16
+    span:
+    - body
+    - 617
+    - 655
+  label: 闢漆氣
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d2d17
+    span:
+    - body
+    - 655
+    - 676
+  label: 闢瘡瘃
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2d3
+    span:
+    - body
+    - 676
+    - 1844
+  label: 起死門
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d3d2
+    span:
+    - body
+    - 679
+    - 772
+  label: 藥名救絕仙丹
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d3d3
+    span:
+    - body
+    - 772
+    - 815
+  label: 騎牛法
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d3d4
+    span:
+    - body
+    - 815
+    - 887
+  label: 溺死
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d3d5
+    span:
+    - body
+    - 887
+    - 946
+  label: 救誤死
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d3d6
+    span:
+    - body
+    - 946
+    - 999
+  label: 急痧將死
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d3d7
+    span:
+    - body
+    - 999
+    - 1042
+  label: 卒中惡死
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d3d8
+    span:
+    - body
+    - 1042
+    - 1062
+  label: 人卒暴死
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d3d9
+    span:
+    - body
+    - 1062
+    - 1093
+  label: 還魂湯
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d3d10
+    span:
+    - body
+    - 1093
+    - 1142
+  label: 血風攻死
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d3d11
+    span:
+    - body
+    - 1142
+    - 1184
+  label: 打死
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d3d12
+    span:
+    - body
+    - 1184
+    - 1251
+  label: 小兒驚死
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d3d13
+    span:
+    - body
+    - 1251
+    - 1277
+  label: 解藥毒死
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d3d14
+    span:
+    - body
+    - 1277
+    - 1301
+  label: 產後暈絕
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d3d15
+    span:
+    - body
+    - 1301
+    - 1324
+  label: 喉痹垂死
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d3d16
+    span:
+    - body
+    - 1324
+    - 1479
+  label: 華佗危病方
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d3d17
+    span:
+    - body
+    - 1479
+    - 1565
+  label: 援絕神方
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d3d18
+    span:
+    - body
+    - 1565
+    - 1844
+  label: 金瘡鐵扇散
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2d4
+    span:
+    - body
+    - 1844
+    - 2145
+  label: 保生門
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d4d2
+    span:
+    - body
+    - 1847
+    - 1869
+  label: 損目破睛
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d4d3
+    span:
+    - body
+    - 1869
+    - 1963
+  label: 腦破折骨
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d4d4
+    span:
+    - body
+    - 1963
+    - 1983
+  label: 眉落復生
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d4d5
+    span:
+    - body
+    - 1983
+    - 2038
+  label: 卒心急痛
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d4d6
+    span:
+    - body
+    - 2038
+    - 2145
+  label: 痘瘡壞症
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2d5
+    span:
+    - body
+    - 2145
+    - 2788
+  label: 奇藥門
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d5d2
+    span:
+    - body
+    - 2148
+    - 2185
+  label: 立泯傷腫
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d5d3
+    span:
+    - body
+    - 2185
+    - 2238
+  label: 探生散
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d5d4
+    span:
+    - body
+    - 2238
+    - 2286
+  label: 接骨散
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d5d5
+    span:
+    - body
+    - 2286
+    - 2514
+  label: 睡聖散
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d5d6
+    span:
+    - body
+    - 2514
+    - 2560
+  label: 瀉毒神丹
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d5d7
+    span:
+    - body
+    - 2560
+    - 2620
+  label: 逐火丹
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d5d8
+    span:
+    - body
+    - 2620
+    - 2662
+  label: 斬鬼丹
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d5d9
+    span:
+    - body
+    - 2662
+    - 2695
+  label: 長髮方
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d5d10
+    span:
+    - body
+    - 2695
+    - 2737
+  label: 拔毒異法
+  type: section
+  level: 4
+- ref:
+    seq: 1
+    marker_id: KR3ed105_jc_001-d3.d2.d5d11
+    span:
+    - body
+    - 2737
+    - 2788
+  label: 治諸毒不收口
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_000-d3.h1s1
+    span:
+    - body
+    - 0
+    - 6223
+  label: 串雅外編
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3d2
+    span:
+    - body
+    - 2
+    - 409
+  label: 針法門
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d2d2
+    span:
+    - body
+    - 5
+    - 163
+  label: 猢猻癆
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d2d3
+    span:
+    - body
+    - 163
+    - 181
+  label: 挑悶疹子
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d2d4
+    span:
+    - body
+    - 181
+    - 195
+  label: 喉痹
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d2d5
+    span:
+    - body
+    - 195
+    - 300
+  label: 百發神針
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d2d6
+    span:
+    - body
+    - 300
+    - 359
+  label: 消癖神火針
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d2d7
+    span:
+    - body
+    - 359
+    - 409
+  label: 陰症散毒針
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3d3
+    span:
+    - body
+    - 409
+    - 1244
+  label: 灸法門
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d3d2
+    span:
+    - body
+    - 412
+    - 492
+  label: 醫小兒
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d3d3
+    span:
+    - body
+    - 492
+    - 545
+  label: 雞爪風
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d3d4
+    span:
+    - body
+    - 545
+    - 571
+  label: 乾霍亂死灸法
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d3d5
+    span:
+    - body
+    - 571
+    - 633
+  label: 附子灸
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d3d6
+    span:
+    - body
+    - 633
+    - 744
+  label: 黃蠟灸
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d3d7
+    span:
+    - body
+    - 744
+    - 768
+  label: 灸耳聾
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d3d8
+    span:
+    - body
+    - 768
+    - 863
+  label: 疝氣偏墜
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d3d9
+    span:
+    - body
+    - 863
+    - 963
+  label: 灸癰疽
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d3d10
+    span:
+    - body
+    - 963
+    - 1009
+  label: 雞子灸
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d3d11
+    span:
+    - body
+    - 1009
+    - 1116
+  label: 桑木灸
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d3d12
+    span:
+    - body
+    - 1116
+    - 1209
+  label: 碗灸
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d3d13
+    span:
+    - body
+    - 1209
+    - 1244
+  label: 麻葉灸
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3d4
+    span:
+    - body
+    - 1244
+    - 2309
+  label: 熏法門
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d2
+    span:
+    - body
+    - 1247
+    - 1295
+  label: 鵝掌風
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d3
+    span:
+    - body
+    - 1295
+    - 1315
+  label: 蜈蚣咬
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d4
+    span:
+    - body
+    - 1315
+    - 1346
+  label: 牛皮癬
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d5
+    span:
+    - body
+    - 1346
+    - 1384
+  label: 口眼歪斜
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d6
+    span:
+    - body
+    - 1384
+    - 1420
+  label: 久病截瘧
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d7
+    span:
+    - body
+    - 1420
+    - 1429
+  label: 痘不脫黶
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d8
+    span:
+    - body
+    - 1429
+    - 1491
+  label: 蟲牙
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d9
+    span:
+    - body
+    - 1491
+    - 1557
+  label: 頭風插耳
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d10
+    span:
+    - body
+    - 1557
+    - 1593
+  label: 喉痹
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d11
+    span:
+    - body
+    - 1593
+    - 1637
+  label: 喉症開關
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d12
+    span:
+    - body
+    - 1637
+    - 1717
+  label: 喉閉
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d13
+    span:
+    - body
+    - 1717
+    - 1777
+  label: 小兒脫肛
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d14
+    span:
+    - body
+    - 1777
+    - 1830
+  label: 霍亂轉筋
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d15
+    span:
+    - body
+    - 1830
+    - 1877
+  label: 疥瘡
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d16
+    span:
+    - body
+    - 1877
+    - 1947
+  label: 癱瘓頑風
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d17
+    span:
+    - body
+    - 1947
+    - 1995
+  label: 手足風痛
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d18
+    span:
+    - body
+    - 1995
+    - 2016
+  label: 拳毛倒睫
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d19
+    span:
+    - body
+    - 2016
+    - 2045
+  label: 破傷風
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d20
+    span:
+    - body
+    - 2045
+    - 2073
+  label: 舌脹出血
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d21
+    span:
+    - body
+    - 2073
+    - 2102
+  label: 手汗
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d22
+    span:
+    - body
+    - 2102
+    - 2142
+  label: 咳嗽熏法
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d23
+    span:
+    - body
+    - 2142
+    - 2185
+  label: 熏嗽
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d24
+    span:
+    - body
+    - 2185
+    - 2257
+  label: 青布熏
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d4d25
+    span:
+    - body
+    - 2257
+    - 2309
+  label: 支太醫桃葉熏
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3d5
+    span:
+    - body
+    - 2309
+    - 3244
+  label: 貼法門
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d2
+    span:
+    - body
+    - 2312
+    - 2354
+  label: 痢疾塞肚
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d3
+    span:
+    - body
+    - 2354
+    - 2367
+  label: 小兒赤眼
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d4
+    span:
+    - body
+    - 2367
+    - 2406
+  label: 小兒熏舌
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d5
+    span:
+    - body
+    - 2406
+    - 2433
+  label: 收陰症傷寒
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d6
+    span:
+    - body
+    - 2433
+    - 2445
+  label: 止自汗
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d7
+    span:
+    - body
+    - 2445
+    - 2473
+  label: 截驚法
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d8
+    span:
+    - body
+    - 2473
+    - 2526
+  label: 嬰兒瘧疾
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d9
+    span:
+    - body
+    - 2526
+    - 2593
+  label: 隔皮取膿
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d10
+    span:
+    - body
+    - 2593
+    - 2648
+  label: 痞塊
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d11
+    span:
+    - body
+    - 2648
+    - 2705
+  label: 牙齒疼痛
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d12
+    span:
+    - body
+    - 2705
+    - 2755
+  label: 截瘧丹
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d13
+    span:
+    - body
+    - 2755
+    - 2793
+  label: 貼臍截瘧
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d14
+    span:
+    - body
+    - 2793
+    - 2842
+  label: 難產仙方
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d15
+    span:
+    - body
+    - 2842
+    - 2878
+  label: 如神丹
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d16
+    span:
+    - body
+    - 2878
+    - 2910
+  label: 地黃膏
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d17
+    span:
+    - body
+    - 2910
+    - 2945
+  label: 水瀉不止
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d18
+    span:
+    - body
+    - 2945
+    - 3195
+  label: 痢疾噤口
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d19
+    span:
+    - body
+    - 3195
+    - 3219
+  label: 小兒口內流涎
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d5d20
+    span:
+    - body
+    - 3219
+    - 3244
+  label: 牙痛
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3d6
+    span:
+    - body
+    - 3244
+    - 4061
+  label: 蒸法門
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d6d2
+    span:
+    - body
+    - 3247
+    - 3375
+  label: 癘風
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d6d3
+    span:
+    - body
+    - 3375
+    - 3439
+  label: 骨蒸發熱
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d6d4
+    span:
+    - body
+    - 3439
+    - 3482
+  label: 腳氣腫痛
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d6d5
+    span:
+    - body
+    - 3482
+    - 3584
+  label: 風濕痰病
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d6d6
+    span:
+    - body
+    - 3584
+    - 3725
+  label: 千金神草方
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d6d7
+    span:
+    - body
+    - 3725
+    - 3795
+  label: 阮河南桃葉蒸
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d6d8
+    span:
+    - body
+    - 3795
+    - 3877
+  label: 蠶砂蒸
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d6d9
+    span:
+    - body
+    - 3877
+    - 3947
+  label: 蒸腳氣
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d6d10
+    span:
+    - body
+    - 3947
+    - 4061
+  label: 荊葉蒸
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3d7
+    span:
+    - body
+    - 4061
+    - 4561
+  label: 洗法門
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d7d2
+    span:
+    - body
+    - 4064
+    - 4079
+  label: 小兒咳嗽
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d7d3
+    span:
+    - body
+    - 4079
+    - 4113
+  label: 洗頭明目
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d7d4
+    span:
+    - body
+    - 4113
+    - 4180
+  label: 洗青盲
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d7d5
+    span:
+    - body
+    - 4180
+    - 4206
+  label: 洗癩頭方
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d7d6
+    span:
+    - body
+    - 4206
+    - 4273
+  label: 洗癰疽
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d7d7
+    span:
+    - body
+    - 4273
+    - 4344
+  label: 洗凍瘃
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d7d8
+    span:
+    - body
+    - 4344
+    - 4394
+  label: 五枝浴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d7d9
+    span:
+    - body
+    - 4394
+    - 4561
+  label: 楊枝浴
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3d8
+    span:
+    - body
+    - 4561
+    - 4662
+  label: 熨法門
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d8d2
+    span:
+    - body
+    - 4564
+    - 4599
+  label: 痞積
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d8d3
+    span:
+    - body
+    - 4599
+    - 4662
+  label: 皮熨
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3d9
+    span:
+    - body
+    - 4662
+    - 5210
+  label: 吸法門
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d9d2
+    span:
+    - body
+    - 4665
+    - 4710
+  label: 還魂丹
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d9d3
+    span:
+    - body
+    - 4710
+    - 4740
+  label: 青火金針
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d9d4
+    span:
+    - body
+    - 4740
+    - 4800
+  label: 頭風苦痛
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d9d5
+    span:
+    - body
+    - 4800
+    - 4825
+  label: 傷寒咳逆
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d9d6
+    span:
+    - body
+    - 4825
+    - 4873
+  label: 水腫上氣
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d9d7
+    span:
+    - body
+    - 4873
+    - 4923
+  label: 一切咳嗽
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d9d8
+    span:
+    - body
+    - 4923
+    - 4952
+  label: 冬月喉痹
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d9d9
+    span:
+    - body
+    - 4952
+    - 5021
+  label: 單蛾
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d9d10
+    span:
+    - body
+    - 5021
+    - 5085
+  label: 碧雲散
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d9d11
+    span:
+    - body
+    - 5085
+    - 5144
+  label: 拳毛倒睫
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d9d12
+    span:
+    - body
+    - 5144
+    - 5210
+  label: 石楠葉散
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3d10
+    span:
+    - body
+    - 5210
+    - 6223
+  label: 雜法門
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d2
+    span:
+    - body
+    - 5213
+    - 5257
+  label: 痔瘡坐袋
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d3
+    span:
+    - body
+    - 5257
+    - 5303
+  label: 濕瘡踏袋
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d4
+    span:
+    - body
+    - 5303
+    - 5408
+  label: 黃疸取黃
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d5
+    span:
+    - body
+    - 5408
+    - 5450
+  label: 香櫞包法
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d6
+    span:
+    - body
+    - 5450
+    - 5474
+  label: 耳鳴塞耳
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d7
+    span:
+    - body
+    - 5474
+    - 5505
+  label: 產婦衄血
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d8
+    span:
+    - body
+    - 5505
+    - 5539
+  label: 衄血
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d9
+    span:
+    - body
+    - 5539
+    - 5631
+  label: 消毒燈照
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d10
+    span:
+    - body
+    - 5631
+    - 5700
+  label: 掌中取積
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d11
+    span:
+    - body
+    - 5700
+    - 5763
+  label: 縮贅瘤
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d12
+    span:
+    - body
+    - 5763
+    - 5795
+  label: 敖醫官釣骨法
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d13
+    span:
+    - body
+    - 5795
+    - 5834
+  label: 提金散
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d14
+    span:
+    - body
+    - 5834
+    - 5924
+  label: 臌脹取水
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d15
+    span:
+    - body
+    - 5924
+    - 5998
+  label: 劫腫法
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d16
+    span:
+    - body
+    - 5998
+    - 6037
+  label: 頭痛
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d17
+    span:
+    - body
+    - 6037
+    - 6090
+  label: 又法
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d18
+    span:
+    - body
+    - 6090
+    - 6138
+  label: 引火法
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d19
+    span:
+    - body
+    - 6138
+    - 6170
+  label: 又法
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3ed105_jc_002-d3.d3.d10d20
+    span:
+    - body
+    - 6170
+    - 6223
+  label: 溫劑種子
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_000-d3.h1s1
+    span:
+    - body
+    - 0
+    - 3921
+  label: 串雅外編
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4d2
+    span:
+    - body
+    - 2
+    - 108
+  label: 偽品門
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d2d2
+    span:
+    - body
+    - 5
+    - 66
+  label: 假乳香
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d2d3
+    span:
+    - body
+    - 66
+    - 108
+  label: 假象皮膏
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4d3
+    span:
+    - body
+    - 108
+    - 581
+  label: 法制門
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d3d2
+    span:
+    - body
+    - 111
+    - 183
+  label: 法制青皮
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d3d3
+    span:
+    - body
+    - 183
+    - 214
+  label: 烏龍膽
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d3d4
+    span:
+    - body
+    - 214
+    - 251
+  label: 白豆蔻
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d3d5
+    span:
+    - body
+    - 251
+    - 285
+  label: 法制桔紅
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d3d6
+    span:
+    - body
+    - 285
+    - 320
+  label: 法制檳榔
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d3d7
+    span:
+    - body
+    - 320
+    - 363
+  label: 法制芽茶
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d3d8
+    span:
+    - body
+    - 363
+    - 415
+  label: 香茶
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d3d9
+    span:
+    - body
+    - 415
+    - 456
+  label: 又方
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d3d10
+    span:
+    - body
+    - 456
+    - 495
+  label: 法制枳實
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d3d11
+    span:
+    - body
+    - 495
+    - 528
+  label: 法制人參
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d3d12
+    span:
+    - body
+    - 528
+    - 581
+  label: 法制桃仁
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4d4
+    span:
+    - body
+    - 581
+    - 2334
+  label: 藥品門
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d2
+    span:
+    - body
+    - 584
+    - 674
+  label: 三奇曲
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d3
+    span:
+    - body
+    - 674
+    - 764
+  label: 靈砂
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d4
+    span:
+    - body
+    - 764
+    - 947
+  label: 紫雪
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d5
+    span:
+    - body
+    - 947
+    - 1126
+  label: 紅雪
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d6
+    span:
+    - body
+    - 1126
+    - 1242
+  label: 碧雪
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d7
+    span:
+    - body
+    - 1242
+    - 1293
+  label: 硝石
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d8
+    span:
+    - body
+    - 1293
+    - 1368
+  label: 礬石
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d9
+    span:
+    - body
+    - 1368
+    - 1455
+  label: 飛黃
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d10
+    span:
+    - body
+    - 1455
+    - 1528
+  label: 土黃
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d11
+    span:
+    - body
+    - 1528
+    - 1632
+  label: 元霜
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d12
+    span:
+    - body
+    - 1632
+    - 1710
+  label: 取綠豆油
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d13
+    span:
+    - body
+    - 1710
+    - 1763
+  label: 油胭脂
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d14
+    span:
+    - body
+    - 1763
+    - 1811
+  label: 造海石
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d15
+    span:
+    - body
+    - 1811
+    - 1874
+  label: 取草汞
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d16
+    span:
+    - body
+    - 1874
+    - 1942
+  label: 鼻菸
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d17
+    span:
+    - body
+    - 1942
+    - 2057
+  label: 雞子雄黃
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d18
+    span:
+    - body
+    - 2057
+    - 2243
+  label: 水銀霜
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d19
+    span:
+    - body
+    - 2243
+    - 2305
+  label: 石菖蒲酒
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d4d20
+    span:
+    - body
+    - 2305
+    - 2334
+  label: 代茶湯
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4d5
+    span:
+    - body
+    - 2334
+    - 3163
+  label: 食品門
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d5d2
+    span:
+    - body
+    - 2337
+    - 2382
+  label: 香橙湯
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d5d3
+    span:
+    - body
+    - 2382
+    - 2437
+  label: 栝蔞粉
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d5d4
+    span:
+    - body
+    - 2437
+    - 2542
+  label: 瓊玉膏
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d5d5
+    span:
+    - body
+    - 2542
+    - 2567
+  label: 糟川芎
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d5d6
+    span:
+    - body
+    - 2567
+    - 2606
+  label: 止瘧果
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d5d7
+    span:
+    - body
+    - 2606
+    - 2640
+  label: 金棗仙方
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d5d8
+    span:
+    - body
+    - 2640
+    - 2686
+  label: 藥梅
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d5d9
+    span:
+    - body
+    - 2686
+    - 2799
+  label: 川芎茶
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d5d10
+    span:
+    - body
+    - 2799
+    - 2903
+  label: 蓮花肚
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d5d11
+    span:
+    - body
+    - 2903
+    - 2974
+  label: 香鰻
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d5d12
+    span:
+    - body
+    - 2974
+    - 3019
+  label: 藥肺
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d5d13
+    span:
+    - body
+    - 3019
+    - 3085
+  label: 長壽粉
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d5d14
+    span:
+    - body
+    - 3085
+    - 3163
+  label: 九仙王道糕
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4d6
+    span:
+    - body
+    - 3163
+    - 3921
+  label: 雜品門
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d6d2
+    span:
+    - body
+    - 3166
+    - 3252
+  label: 紫金錠
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d6d3
+    span:
+    - body
+    - 3252
+    - 3310
+  label: 十香丸
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d6d4
+    span:
+    - body
+    - 3310
+    - 3350
+  label: 神妙痧藥
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d6d5
+    span:
+    - body
+    - 3350
+    - 3391
+  label: 又方
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d6d6
+    span:
+    - body
+    - 3391
+    - 3460
+  label: 蟾酥丸
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d6d7
+    span:
+    - body
+    - 3460
+    - 3541
+  label: 又方
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d6d8
+    span:
+    - body
+    - 3541
+    - 3607
+  label: 望梅丸
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d6d9
+    span:
+    - body
+    - 3607
+    - 3697
+  label: 龍腦雞酥丸
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d6d10
+    span:
+    - body
+    - 3697
+    - 3752
+  label: 參杏丸
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d6d11
+    span:
+    - body
+    - 3752
+    - 3800
+  label: 上清丸
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d6d12
+    span:
+    - body
+    - 3800
+    - 3850
+  label: 玉泉丸
+  type: section
+  level: 4
+- ref:
+    seq: 3
+    marker_id: KR3ed105_jc_003-d3.d4.d6d13
+    span:
+    - body
+    - 3850
+    - 3921
+  label: 太倉丸
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_000-d3.h1s1
+    span:
+    - body
+    - 0
+    - 853
+  label: 串雅外編
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d3.d5d2
+    span:
+    - body
+    - 2
+    - 853
+  label: 取蟲門
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d3.d5.d2d2
+    span:
+    - body
+    - 5
+    - 60
+  label: 取牙蟲
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d3.d5.d2d3
+    span:
+    - body
+    - 60
+    - 114
+  label: 牙蟲作痛
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d3.d5.d2d4
+    span:
+    - body
+    - 114
+    - 163
+  label: 寸白蛔蟲
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d3.d5.d2d5
+    span:
+    - body
+    - 163
+    - 213
+  label: 下蛔蟲
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d3.d5.d2d6
+    span:
+    - body
+    - 213
+    - 241
+  label: 腹中蟲痛
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d3.d5.d2d7
+    span:
+    - body
+    - 241
+    - 272
+  label: 又方
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d3.d5.d2d8
+    span:
+    - body
+    - 272
+    - 287
+  label: 取疽瘡蟲
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d3.d5.d2d9
+    span:
+    - body
+    - 287
+    - 339
+  label: 消渴有蟲
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d3.d5.d2d10
+    span:
+    - body
+    - 339
+    - 430
+  label: 取疳眼蟲
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d3.d5.d2d11
+    span:
+    - body
+    - 430
+    - 465
+  label: 三十六黃
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d3.d5.d2d12
+    span:
+    - body
+    - 465
+    - 551
+  label: 臁瘡生蟲
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d3.d5.d2d13
+    span:
+    - body
+    - 551
+    - 572
+  label: 腸痔出血
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d3.d5.d2d14
+    span:
+    - body
+    - 572
+    - 715
+  label: 大風癩蟲
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d3.d5.d2d15
+    span:
+    - body
+    - 715
+    - 774
+  label: 癘風有蟲
+  type: section
+  level: 4
+- ref:
+    seq: 4
+    marker_id: KR3ed105_jc_004-d3.d5.d2d16
+    span:
+    - body
+    - 774
+    - 853
+  label: 大風癘蟲
+  type: section
+  level: 4
+hash: sha256:3d869e5fcbe08fe7c1655e58c00a1b7d1921735e300a4214f644ad2021eb8546
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

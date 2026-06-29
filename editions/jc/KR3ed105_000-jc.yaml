@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR3ed105/jc/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 串雅外編
+  hash: sha256:c7f288f56cc917d80733528857cfe387049cf04beb32b2bdaa99a318288f9e6c
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ed105_jc_000-d3.h1s1}
+  - {type: 'tls:div-start', offset: 4, content: '', id: KR3ed105_jc_000-d3d2, level: 2, head_text: 卷一}
+metadata:
+  title: 串雅內外編
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ed105.xml
+hash: sha256:6c36bb1d8777a607bcf546671bf118a00a696e31980b72c4e2d3f2ceb52cf23f
