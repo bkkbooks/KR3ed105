@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ed105/v1
 canonical_location: https://kanripo.org/bkk/KR3ed105/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 串雅內外編
   identifiers:
@@ -18,21 +18,22 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR3ed105_000.yaml, hash: 'sha256:6c36bb1d8777a607bcf546671bf118a00a696e31980b72c4e2d3f2ceb52cf23f'}
-  - {seq: 1, filename: KR3ed105_001.yaml, hash: 'sha256:a553a7b04587db0ed2158eee56236cbf040bd747c82b5252cbe01c24a2e121e5'}
-  - {seq: 2, filename: KR3ed105_002.yaml, hash: 'sha256:4edcc506476d3f3b61ecd9386f195c4a0003313d265b4976acd3945f3510ec12'}
-  - {seq: 3, filename: KR3ed105_003.yaml, hash: 'sha256:03f492c3a0a0cc08f2929406e16977548888b3866a02384afc9e1bddf0fc8fc3'}
-  - {seq: 4, filename: KR3ed105_004.yaml, hash: 'sha256:abf6cd2814f821b4754809e5aad22168cde1f60d27c283d82f67bf66b0d692fa'}
+  - {seq: 1, filename: KR3ed105_001.yaml, hash: 'sha256:04c04327ff2104b3da7ed3a6bb6e7641ae243398dab380a1738146155c9700df'}
+  - {seq: 2, filename: KR3ed105_002.yaml, hash: 'sha256:3a16d64558edcf05b9fd43a0271c68fb99a68f682197af163bd035d8aed9d8c6'}
+  - {seq: 3, filename: KR3ed105_003.yaml, hash: 'sha256:b39ef66bc7beab18b5cfb33fcea8a659f9df5722d68c07d5fa1ab3682b7a8739'}
+  - {seq: 4, filename: KR3ed105_004.yaml, hash: 'sha256:6defc15d7488830e7a53b165677d91aee77d67e900504b016c6aff8ca006c816'}
   - {seq: 0, filename: KR3ed105_000.yaml, hash: 'sha256:6c36bb1d8777a607bcf546671bf118a00a696e31980b72c4e2d3f2ceb52cf23f'}
-  - {seq: 1, filename: KR3ed105_001.yaml, hash: 'sha256:a553a7b04587db0ed2158eee56236cbf040bd747c82b5252cbe01c24a2e121e5'}
-  - {seq: 2, filename: KR3ed105_002.yaml, hash: 'sha256:4edcc506476d3f3b61ecd9386f195c4a0003313d265b4976acd3945f3510ec12'}
-  - {seq: 3, filename: KR3ed105_003.yaml, hash: 'sha256:03f492c3a0a0cc08f2929406e16977548888b3866a02384afc9e1bddf0fc8fc3'}
-  - {seq: 4, filename: KR3ed105_004.yaml, hash: 'sha256:abf6cd2814f821b4754809e5aad22168cde1f60d27c283d82f67bf66b0d692fa'}
+  - {seq: 1, filename: KR3ed105_001.yaml, hash: 'sha256:04c04327ff2104b3da7ed3a6bb6e7641ae243398dab380a1738146155c9700df'}
+  - {seq: 2, filename: KR3ed105_002.yaml, hash: 'sha256:3a16d64558edcf05b9fd43a0271c68fb99a68f682197af163bd035d8aed9d8c6'}
+  - {seq: 3, filename: KR3ed105_003.yaml, hash: 'sha256:b39ef66bc7beab18b5cfb33fcea8a659f9df5722d68c07d5fa1ab3682b7a8739'}
+  - {seq: 4, filename: KR3ed105_004.yaml, hash: 'sha256:6defc15d7488830e7a53b165677d91aee77d67e900504b016c6aff8ca006c816'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR3ed105_000.markers.yaml, hash: 'sha256:b9827769c5bc8b2a95bc44dc6387e2fbb0ca7589c971959927d0720e3e8e05e6'}
-  - {seq: 1, role: markers, filename: assets/KR3ed105_001.markers.yaml, hash: 'sha256:143decec56401351af36cc388acd7fbaf8cb955cdcab085398a378b7c3a4c277'}
-  - {seq: 2, role: markers, filename: assets/KR3ed105_002.markers.yaml, hash: 'sha256:ac67335f79e4eafd251554f5203f5401b6dd1b9cbb31f08921234eeabda448ac'}
-  - {seq: 3, role: markers, filename: assets/KR3ed105_003.markers.yaml, hash: 'sha256:7a9c98cff6b3893442158d5976b4707dc3c114ae6331c40727d4ab161e73afb0'}
-  - {seq: 4, role: markers, filename: assets/KR3ed105_004.markers.yaml, hash: 'sha256:c5c417612d3cae4346f820787d659b615f9bf7d56328f12ea77599f7cdff370b'}
+  - {seq: 1, role: markers, filename: assets/KR3ed105_001.markers.yaml, hash: 'sha256:41c1df6c895651b6f7ed50673cb47c41f856e3a26f021f09ec539e615ef94f87'}
+  - {seq: 2, role: markers, filename: assets/KR3ed105_002.markers.yaml, hash: 'sha256:01ac251734e74978bd9c4c6bcf6a60e1b7d309e0405c785d78fdd1a30dcd2a12'}
+  - {seq: 3, role: markers, filename: assets/KR3ed105_003.markers.yaml, hash: 'sha256:1228bf7d85c2d8178e732b9a950cdf70185bb5daa041795fcaafe9ac811c87ba'}
+  - {seq: 4, role: markers, filename: assets/KR3ed105_004.markers.yaml, hash: 'sha256:de330f5c6e7ec872c8314f6d1dabdb2d1b7525ad4d58ecf3f04512b8a782bc98'}
+  - {seq: 0, role: markers, filename: assets/KR3ed105_000.markers.yaml, hash: 'sha256:b9827769c5bc8b2a95bc44dc6387e2fbb0ca7589c971959927d0720e3e8e05e6'}
 table_of_contents:
 - ref:
     seq: 0
@@ -5484,4 +5485,7 @@ table_of_contents:
   label: 大風癘蟲
   type: section
   level: 4
-hash: sha256:7c2ca3beaa3e92666492023f94b5a0b09a27f97f519994afa33ea317e34572c3
+hash: sha256:ad2bbd698b51da283daf08806f7ac270bcc2e23ac0eab44503233969fdd67306
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
