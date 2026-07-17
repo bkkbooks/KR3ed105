@@ -28,12 +28,11 @@ assets:
   - {seq: 3, filename: KR3ed105_003.yaml, hash: 'sha256:b39ef66bc7beab18b5cfb33fcea8a659f9df5722d68c07d5fa1ab3682b7a8739'}
   - {seq: 4, filename: KR3ed105_004.yaml, hash: 'sha256:6defc15d7488830e7a53b165677d91aee77d67e900504b016c6aff8ca006c816'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ed105_000.markers.yaml, hash: 'sha256:b9827769c5bc8b2a95bc44dc6387e2fbb0ca7589c971959927d0720e3e8e05e6'}
-  - {seq: 1, role: markers, filename: assets/KR3ed105_001.markers.yaml, hash: 'sha256:41c1df6c895651b6f7ed50673cb47c41f856e3a26f021f09ec539e615ef94f87'}
-  - {seq: 2, role: markers, filename: assets/KR3ed105_002.markers.yaml, hash: 'sha256:01ac251734e74978bd9c4c6bcf6a60e1b7d309e0405c785d78fdd1a30dcd2a12'}
-  - {seq: 3, role: markers, filename: assets/KR3ed105_003.markers.yaml, hash: 'sha256:1228bf7d85c2d8178e732b9a950cdf70185bb5daa041795fcaafe9ac811c87ba'}
-  - {seq: 4, role: markers, filename: assets/KR3ed105_004.markers.yaml, hash: 'sha256:de330f5c6e7ec872c8314f6d1dabdb2d1b7525ad4d58ecf3f04512b8a782bc98'}
-  - {seq: 0, role: markers, filename: assets/KR3ed105_000.markers.yaml, hash: 'sha256:b9827769c5bc8b2a95bc44dc6387e2fbb0ca7589c971959927d0720e3e8e05e6'}
+  - {seq: 0, role: markers, filename: assets/KR3ed105_000.markers.yaml, hash: 'sha256:84d2bb4ed96b7504d80ec0da7d72298c44b48ce102944859caa6cba5668dbb68'}
+  - {seq: 1, role: markers, filename: assets/KR3ed105_001.markers.yaml, hash: 'sha256:acd30573606beb8c823dfcc9fba286bcd7e57058083b8747b9eee8467d95b5fb'}
+  - {seq: 2, role: markers, filename: assets/KR3ed105_002.markers.yaml, hash: 'sha256:c89a23bd01c899fc3ed322cd142e665f7ea56a137147af4d17350b51d63c8e15'}
+  - {seq: 3, role: markers, filename: assets/KR3ed105_003.markers.yaml, hash: 'sha256:16fd238377cc2d7b540e5a22ca07c30995dd0cd2911676d3121b39d25349f218'}
+  - {seq: 4, role: markers, filename: assets/KR3ed105_004.markers.yaml, hash: 'sha256:6d0e78b0b5bc7f291d6201b3b99ae2b90798ff880e48c485a0371799e4018caa'}
 table_of_contents:
 - ref:
     seq: 0
@@ -5485,7 +5484,7 @@ table_of_contents:
   label: 大風癘蟲
   type: section
   level: 4
-hash: sha256:ad2bbd698b51da283daf08806f7ac270bcc2e23ac0eab44503233969fdd67306
+hash: sha256:731643de339443c7852c5a13ae5eb0e9f67e143fe21447abfd1d54a29c421e14
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
